@@ -1,4 +1,4 @@
-### A Model‑Free, Assumption‑Free, Empirical Survival Method Inspired by C. S. Peirce
+### A Model‑Free, Assumption‑Free, Empirical Survival Method
 
 **Author:** Inspired by C. S. Peirce and Hernan • Idea and implementation by AI • assisted by Drifting 
 
