@@ -1,1 +1,0 @@
-CzechFOI-DRATE-OPENSCI
