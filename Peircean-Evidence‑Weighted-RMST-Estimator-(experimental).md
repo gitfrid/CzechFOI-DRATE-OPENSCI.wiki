@@ -125,13 +125,13 @@ This isolates the portion of the effect supported by strong evidence.
 
 ---
 
-# 5. Bootstrap Confidence Intervals
+# 5. Bootstrap confidence intervals
 
 To quantify uncertainty:
 
 1. Resample individuals with replacement.  
-2. Recompute $S_u(t)$, $S_v(t)$, $w(t)$, RMST$_{\text{emp}}$, and RMST$_{\text{P}}$.  
-3. Repeat $B$ times (e.g., $B = 2000$).  
+2. Recompute S_u(t), S_v(t), w(t), RMST_emp, and RMST_P.  
+3. Repeat B times (e.g., B = 2000).  
 4. Use percentile intervals.
 
 This yields robust, assumption‑free confidence intervals.
