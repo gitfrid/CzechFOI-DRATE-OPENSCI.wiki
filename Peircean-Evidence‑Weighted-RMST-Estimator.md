@@ -1,7 +1,7 @@
 # Peircean Evidence‑Weighted RMST Estimator  
 ### A Model‑Free, Assumption‑Free, Empirical Survival Method Inspired by C. S. Peirce
 
-**Author:** Inspired by C. S. Peirce • idea and implementation by AI • assisted by Drifting 
+**Author:** Inspired by C. S. Peirce and Hernan • Idea and implementation by AI • assisted by Drifting 
 
 ## Abstract
 
