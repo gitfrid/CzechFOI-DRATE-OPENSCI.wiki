@@ -1,4 +1,3 @@
-# Peircean Evidence-Weighted RMST (v1.3)
 
 ### A Model‑Free, Assumption‑Free, Empirical Survival Method
 **Author:** Inspired by C. S. Peirce and Hernán • Implementation by AI • Assisted by gitfrid
