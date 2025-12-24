@@ -1,6 +1,57 @@
+# Foundational principles
 
-### A Model‑Free, Assumption‑Free, Empirical Survival Method
+## A Model‑Free, Assumption‑Free, Empirical Survival Method
 **Author:** Inspired by C. S. Peirce and Hernán • Implementation by AI • Assisted by gitfrid
+
+This page outlines the foundational principles of the **AE) C.S. Pierce Evidence-Weighted RMST** script. 
+The method bridges the gap between clinical epidemiology and information theory, calculating not just "if" a result occurred, but the **integrity of the signal** itself.
+
+---
+
+## 1. Mathematical Foundation (The Statistics)
+The core of the analysis relies on **Restricted Mean Survival Time (RMST)** and the **Hypergeometric Distribution**.
+
+* **Assumption-Free:** RMST is mathematically superior to the Hazard Ratio because it does not require "proportional hazards." It measures the area under the curve without assuming the vaccine's effect is constant over time.
+* **Information Influence ($I_t$):** The script uses Hypergeometric logic to measure the probability of an outcome given a finite population. This is a robust frequentist approach to quantify daily statistical certainty.
+
+---
+
+## 2. Causal Integrity (The Science)
+The script follows the **Target Trial Emulation** framework (as championed by Miguel Hernán), ensuring observational data mimics a randomized controlled trial:
+
+* **Time Zero ($T_0$) Alignment:** Everyone starts the analysis at the same relative moment (`FIRST`).
+* **Eliminating Immortal Time Bias:** Vaccinated clones only "enter" the risk set at the actual moment of vaccination.
+* **Eliminating Healthy User Bias:** The +14-day buffer ensures the analysis does not credit the "forced health" of individuals who were healthy enough to walk into a clinic.
+
+---
+
+## 3. The Peircean "Digital Sieve" (The Philosophy)
+The integration of Peircean logic (**Firstness, Secondness, Thirdness**) serves as a mathematical "Stress Test" for the data. While standard $p$-values can be fragile, this script uses **Information Weighting**.
+
+* **Filtering Variance:** It prevents a few outcomes at the end of a study (low-density data) from dictating the results for the majority at the start.
+* **Secondness vs. Thirdness:** The script distinguishes between a "Second" (a brute, random accident/noise) and a "Third" (a law or persistent pattern). 
+* **Abductive Flags:** The script identifies "nodes of truth"—points where the survival benefit (or harm) is so statistically surprising that it demands a causal explanation.
+
+
+
+---
+
+## 4. Application to High-Risk Groups (AG70+)
+In older populations, data is often "noisy" due to competing risks. Standard models may see a random spike in deaths and misinterpret it as a change in vaccine efficacy. 
+
+The Peircean script asks: **"Is this spike an accident, or is it a law?"** By using the `Weighted ΔRMST`, the script prioritizes the "Thirdness" (the actual truth) and allows random noise to fall through the sieve.
+
+---
+
+## Final assessment
+It is a **High-Integrity Scientific Tool**. By removing the standard avenues for "for distortions" in observational data (immortal time and healthy user bias) and adding an Information-Theoretic filter, the script provides a honest report of survival data.
+
+
+
+---
+
+# The Method
+
 
 ---
 
