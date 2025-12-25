@@ -9,8 +9,8 @@
 **HTML Plot Files shown as PNG preview:** [[HTML Plot Files shown as PNG]] 
 
 **Peircean Evidence‑Weighted RMST (experimental):** 
-[[Peircean Evidence‑Weighted RMST - simple explanation]]
-[[Peircean Evidence‑Weighted RMST - methode paper]]
+[[Peircean Evidence‑Weighted RMST - Simple Explanation]]
+[[Peircean Evidence‑Weighted RMST - Methode Paper]]
 
 
 ---
