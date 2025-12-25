@@ -4,6 +4,9 @@ Every method is tested against the real dataset, a stress-test reclassification,
 ---
 
 ### AC) Hernán Style Pooled Logistics (RMST)
+
+Scientific gold standard (except that I did not use covariates by design)
+
 > **What it asks:** "Based on a statistical model, what would the difference in survival time have been if everyone in the population was vaccinated versus if no one was vaccinated?"
 > **How it works:** It uses person-day regression (Logistic Model) to estimate the counterfactual. It smooths the raw data to find the underlying treatment effect while adjusting for time-varying factors.
 
