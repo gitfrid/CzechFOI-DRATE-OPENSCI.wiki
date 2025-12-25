@@ -2,7 +2,7 @@
 ### Quick Navigation
 **Age 70 Mortality Analysis Results:** [[Age 70 Mortality Analysis Results]]
 
-**Simulations:** [[AA) real data sim dose reclassified]] 
+**HTML Plot Files shown as PNG:** [[HTML Plot Files shown as PNG]] 
 
 **Status:** [[under construction]]
 
