@@ -4,7 +4,10 @@
 
 **HTML Plot Files shown as PNG:** [[HTML Plot Files shown as PNG]] 
 
-**Status:** [[under construction]]
+**Peircean Evidence‑Weighted RMST (simple Explanation):** [[Peircean Evidence‑Weighted RMST (simple Explanation)]]
+
+**Peircean Evidence‑Weighted RMST (simple Explanation):** [[Peircean Evidence‑Weighted RMST (simple Explanation)]]
+
 
 ---
 [View Repository](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI) | [Back to Top ↑](#)
