@@ -11,11 +11,11 @@ Every method is tested against the real dataset, a stress-test reclassification,
 
 
 * **Real Data (Czech-FOI):** [Standard AG70 Analysis (.txt)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_AG70.txt?raw=true)
-    * ΔRMST: 17.30 days | 95% CI: [15.21, 19.39] | VE: 62.9% | Survival: 97.4% vs 93.0%
+    * ΔRMST: 17.32 days | 95% CI: [15.13, 19.55] | VE: 62.9% | Survival: 97.4% vs 93.0%
 * **Stress Test (5% UVX->VX):** [Reclassified Dataset Analysis (.txt)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_DeathOrAlive_RECLASSIFIED_AG70.txt?raw=true)
-    * ΔRMST: 6.27 days | 95% CI: [-3.94, 10.74] | VE: 22.1% | Survival: 94.8% vs 93.0%
+    * ΔRMST: 6.27 days | 95% CI: [-3.94, 10.74] | VE: 40.0% | Survival: 95.8% vs 93.1%
 * **Null Hypothesis (HR=1):** [Simulation Dataset Analysis (.txt)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_SIM_AG70.txt?raw=true)
-    * ΔRMST: -0.01 days | 95% CI: [-1.15, 1.13] | VE: 0.0% | Survival: 93.3% vs 93.3%
+    * ΔRMST: -0.48 days | 95% CI: [-3.37, 1.33] | VE: -1.6% | Survival: 96.2% vs 96.3%
 
 ---
 
@@ -35,7 +35,7 @@ Every method is tested against the real dataset, a stress-test reclassification,
     * ΔΔRMST (Bias/Selection Diagnostic): -2.63 days
 * **Null Hypothesis (HR=1):** [Simulation Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70.log?raw=true)
     * Historical ΔRMST: -1.23 days
-    * Clone–Censor ΔRMST: -1.80 days | 95% CI: [-1.15, 1.13] | VE: 0.0% | Survival: 93.3% vs 93.3%
+    * Clone–Censor ΔRMST: -1.80 days | 95% CI: [-4.69, +0.74] | VE: -6.7% | Survival: 93.3% vs 93.3%
     * ΔΔRMST (Bias/Selection Diagnostic): -0.56 days
 
 ---
