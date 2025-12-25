@@ -38,7 +38,7 @@ Scientific gold standard (except that I did not use covariates by design)
 
 ---
 
-### AE) C.S. Pierce Evidence Weighted RMST
+### AE) C.S. Pierce Evidence Weighted RMST (experimental)
 > **What it asks:** "How much 'weight' does each death carry, and what is the robust signal when we adjust for the density of evidence?"
 > **How it works:** An information-theory approach. It compares the Final Empirical result (raw signal) against the Final Weighted result (adjusted for evidence strength to filter out noise).
 
@@ -55,7 +55,7 @@ Scientific gold standard (except that I did not use covariates by design)
 
 ---
 
-### AE) Landmark RMST
+### AE) Landmark RMST (experimental)
 > **What it asks:** "If we pick a fixed starting line (Landmark) once the vaccination program is stable, what is the survival difference from that point on?"
 > **How it works:** It ignores all history prior to the Landmark (day 361) to eliminate early-phase immortal time bias and ensure we are comparing settled cohorts.
 
