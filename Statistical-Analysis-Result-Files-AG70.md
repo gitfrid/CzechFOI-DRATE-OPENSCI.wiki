@@ -1,6 +1,6 @@
-#  Statistical Analysis Result Files (AG70)
 
-This page provides the raw output files for each methodology. Every method is tested against the real dataset, a stress-test reclassification, and a null-hypothesis simulation.
+#### This page provides the raw output files for each methodology. 
+Every method is tested against the real dataset, a stress-test reclassification, and a null-hypothesis simulation.
 
 ---
 
