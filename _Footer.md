@@ -11,7 +11,7 @@
 ---
 
 **Peircean Evidence-Weighted RMST (Experimental):**
-* [[Peircean Evidence-Weighted RMST - Simple Explanation]]
+* [[Peircean Evidence‑Weighted RMST ‐ Simple Explanation]]
 * [[Peircean Evidence‑Weighted RMST ‐ Methode Paper]]
 
 ---
