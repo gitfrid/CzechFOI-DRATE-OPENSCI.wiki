@@ -56,18 +56,18 @@ Every method is tested against the real dataset, a stress-test reclassification,
 
 ---
 
-### AE) Landmark RMST (experimental)
+### AE) Landmark RMST (experimental - contains code bugs)
 > **What it asks:** "If we pick a fixed starting line (Landmark) once the vaccination program is stable, what is the survival difference from that point on?"
 > **How it works:** It ignores all history prior to the Landmark (day 361) to eliminate early-phase immortal time bias and ensure we are comparing settled cohorts.
 
 
 
 * **Real Data (Czech-FOI):** [Standard AG70 Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_AG70.log?raw=true)
-    * ΔRMST: 12.02 days | VE: 44.2% | Survival: 96.7% vs 94.1%
+    * ΔRMST:  days | VE: % | Survival: % vs %
 * **Stress Test (5% UVX->VX):** [Reclassified Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_DeathOrALive_RECLASSIFIED_AG70.log?raw=true)
-    * ΔRMST: 1.76 days | VE: 7.9% | Survival: 94.6% vs 94.1%
+    * ΔRMST:  days | VE: % | Survival: % vs %
 * **Null Hypothesis (HR=1):** [Simulation Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_SIM_AG70.log?raw=true)
-    * ΔRMST: 0.00 days | VE: 0.0% | Survival: 94.3% vs 94.3%
+    * ΔRMST:  days | VE: % | Survival: % vs %
 
 ---
 [🏠 Back to Home](Home)
