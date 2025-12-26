@@ -42,17 +42,17 @@ Every method is tested against the real dataset, a stress-test reclassification,
 
 ### AE) C.S. Pierce Evidence Weighted RMST (experimental)
 > **What it asks:** "How much 'weight' does each death carry, and what is the robust signal when we adjust for the density of evidence?"
-> **How it works:** An information-theory approach. It compares the Final Empirical result (raw signal) against the Final Weighted result (adjusted for evidence strength to filter out noise).
+> **How it works:** An information-theory approach. It filters survival signals through a "surprisal" pipeline (Abductive Logic) to distinguish between systematic effects and noise.
 
 * **Real Data (Czech-FOI):** [Download Log](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_AG70_log.txt?raw=true)
     * Final Empirical ΔRMST: 12.63 days | VE: 46.1% | Survival: 96.8% vs 94.1%
     * Final Weighted ΔRMST: 2.49 days | VE: 9.1% | Survival: 95.5% vs 95.1%
 * **Stress Test (5% UVX->VX):** [Download Log](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_DeathOrAlive_RECLASSIFIED_AG70_log.txt?raw=true)
-    * Final Empirical ΔRMST: 1.84 days | VE: 8.2% | Survival: 94.7% vs 94.1%
-    * Final Weighted ΔRMST: 0.36 days | VE: 1.6% | Survival: 94.3% vs 94.2%
+    * Final Empirical ΔRMST: -0.688 days | VE: -3.5% | Survival: 95.2% vs 95.8%
+    * Final Weighted ΔRMST: -0.747 days | Interpreted Signal: "Evidence favoring Unvax"
 * **Null Hypothesis (HR=1):** [Download Log](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_SIM_AG70_log.txt?raw=true)
-    * Final Empirical ΔRMST: -0.01 days | VE: 0.0% | Survival: 93.3% vs 93.3%
-    * Final Weighted ΔRMST: 0.00 days | VE: 0.0% | Survival: 93.3% vs 93.3%
+    * Final Empirical ΔRMST: 1.843 days | VE: 4.8% | Survival: 96.2% vs 96.3%
+    * Final Weighted ΔRMST: 0.324 days | Interpreted Signal: "Noise / Low Evidence"
 
 ---
 
