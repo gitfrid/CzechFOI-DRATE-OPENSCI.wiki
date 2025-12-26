@@ -65,10 +65,10 @@ Every method is tested against the real dataset, a stress-test reclassification,
 * **Real Data (Czech-FOI):** [Standard AG70 Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_AG70.log?raw=true)
     * Primary ITT-like ΔRMST: +1.31 days | 95% CI: [0.94, 1.97] | VE approx: 0.4% | Survival at 365 days: 96.3% vs 95.1% (vx vs uvx)
     * Sensitivity censoring crossover ΔRMST: +4.67 days | 95% CI: [3.56, 5.32] | VE approx: 1.3% | Survival at 365 days: 96.3% vs 95.0% (vx vs uvx)
-* **Stress Test (5% UVX->VX):** [Reclassified Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE)%20Landmark_RMST/AE)%20Landmark_full_emperical_RMST_DeathOrALive_RECLASSIFIED_AG70.log?raw=true)
+* **Stress Test (5% UVX->VX):** [Reclassified Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_DeathOrALive_RECLASSIFIED_AG70.log?raw=true)
     * Primary ITT-like ΔRMST: +1.15 days | 95% CI: [0.85, 1.93] | VE approx: 0.3% | Survival at 365 days: 94.4% vs 95.1% (vx vs uvx)
     * Sensitivity censoring crossover ΔRMST: +4.13 days | 95% CI: [3.30, 5.21] | VE approx: 1.2% | Survival at 365 days: 94.4% vs 95.0% (vx vs uvx)
-* **Null Hypothesis (HR=1):** [Simulation Dataset Log (.log)](?raw=true)
+* **Null Hypothesis (HR=1):** [Simulation Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_SIM_AG70.log?raw=true)
     * Primary ITT-like ΔRMST: +0.01 days | 95% CI: [-0.31, 0.40] | VE approx: 0.0% | Survival at 365 days: 96.0% vs 96.0% (vx vs uvx)
     * Sensitivity censoring crossover ΔRMST: +0.25 days | 95% CI: [-0.01, 0.57] | VE approx: 0.1% | Survival at 365 days: 96.0% vs 96.0% (vx vs uvx)
 
