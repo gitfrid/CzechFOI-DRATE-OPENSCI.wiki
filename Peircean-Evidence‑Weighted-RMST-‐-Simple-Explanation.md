@@ -26,7 +26,7 @@ It only fully counts days where the difference is supported by strong statistica
 ---
 
 ## Why Peircean?
-Inspired by logician and mathematician **Charles Sanders Peirce**, the method defines evidence as **Surprisal**: the degree of surprise felt when data contradicts what we expect by chance.
+Inspired by logician and mathematician **Charles Sanders Peirce**, the method defines evidence as **Surprisal**: <br>the degree of surprise felt when data contradicts what we expect by chance.
 
 Strong evidence comes from gaps unlikely to happen randomly. If a gap is messy or small, the method treats it as noise and gives it less weight.
 
