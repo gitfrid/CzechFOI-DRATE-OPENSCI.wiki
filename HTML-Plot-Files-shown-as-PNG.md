@@ -121,6 +121,26 @@ Instantaneous risk comparison.
 </details>
 
 <details>
+<summary>AE) Empirical Dynamic CC RMST</summary>
+
+* **Real Data (AG70):**
+    * ![DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_DeltaDelta_RMST.png?raw=true)
+    * ![DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Delta_RMST.png?raw=true)
+    * ![Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Hazard_Ratio.png?raw=true)
+    * ![Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Survival.png?raw=true)
+* **Reclassified (5% UVX):**
+    * ![Reclass DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_DeltaDelta_RMST.png?raw=true)
+    * ![Reclass DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Delta_RMST.png?raw=true)
+    * ![Reclass Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Hazard_Ratio.png?raw=true)
+    * ![Reclass Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Survival.png?raw=true)
+* **Simulation (Null HR=1):**
+    * ![Sim DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_DeltaDelta_RMST.png?raw=true)
+    * ![Sim DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Delta_RMST.png?raw=true)
+    * ![Sim Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Hazard_Ratio.png?raw=true)
+    * ![Sim Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Survival.png?raw=true)
+</details>
+
+<details>
 <summary>AE) C.S. Pierce Evidence Weighted RMST</summary>
 
 * **Real Data (AG70):**
@@ -157,25 +177,6 @@ Instantaneous risk comparison.
     * ![Sim DeltaDelta Comparison](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_SIM_ΔΔRMST_comparison_AG70.png?raw=true)
 </details>
 
-<details>
-<summary>AE) Empirical Dynamic CC RMST</summary>
-
-* **Real Data (AG70):**
-    * ![DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_DeltaDelta_RMST.png?raw=true)
-    * ![DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Delta_RMST.png?raw=true)
-    * ![Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Hazard_Ratio.png?raw=true)
-    * ![Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Survival.png?raw=true)
-* **Reclassified (5% UVX):**
-    * ![Reclass DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_DeltaDelta_RMST.png?raw=true)
-    * ![Reclass DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Delta_RMST.png?raw=true)
-    * ![Reclass Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Hazard_Ratio.png?raw=true)
-    * ![Reclass Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_DeathOrAlive_RECLASSIFIED_AG70_Survival.png?raw=true)
-* **Simulation (Null HR=1):**
-    * ![Sim DeltaDelta](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_DeltaDelta_RMST.png?raw=true)
-    * ![Sim DeltaRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Delta_RMST.png?raw=true)
-    * ![Sim Hazard Ratio](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Hazard_Ratio.png?raw=true)
-    * ![Sim Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Survival.png?raw=true)
-</details>
 
 ---
 
