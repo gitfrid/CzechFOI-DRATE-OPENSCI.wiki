@@ -54,12 +54,15 @@ Every method is tested against the real dataset, a stress-test reclassification,
     * Final Empirical ΔRMST: 1.843 days | VE: 4.8% | Survival: 96.2% vs 96.3%
     * Final Weighted ΔRMST: 0.324 days | Interpreted Signal: "Noise / Low Evidence"
 
+---
 ### AE) Landmark RMST
-> **What it asks:** From the date of first vaccination onward (the landmark), is there a survival difference between people who received the vaccine and those who have not yet been vaccinated?  
-> **How it works:** Everyone alive at the landmark is included. The primary analysis keeps all individuals even if they later change vaccination status; the sensitivity analysis removes switchers, which can exaggerate the benefit due to healthy selection bias.
+> **What it asks:** Starting from the first vaccination (the landmark), is there a difference in survival between vaccinated people and those not yet vaccinated?  
+> **How it works:** Everyone alive at the landmark is included.  
+> - **Primary analysis:** keeps all participants even if they later change vaccination status, reflecting real-world conditions.  
+> - **Sensitivity analysis:** removes people who switch groups, which can overstate the benefit because the remaining group may be healthier.
 
 * **Real Data (Czech-FOI):** [Standard AG70 Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_AG70.log?raw=true)
-    * Primary ITT-like <br>ΔRMST: +1.31 days | 95% CI: [0.94, 1.97] | VE approx: 0.4% | Survival at 365 days: 96.3% vs 95.1% (vx vs uvx)
+    * Primary ITT-like <br>ΔRMST (difference in restricted mean survival time): +1.31 days | 95% CI: [0.94, 1.97] | VE approx: 0.4% | Survival at 365 days: 96.3% vs 95.1% (vx vs uvx)
     * Sensitivity censoring crossover <br>ΔRMST: +4.67 days | 95% CI: [3.56, 5.32] | VE approx: 1.3% | Survival at 365 days: 96.3% vs 95.0% (vx vs uvx)
 * **Stress Test (5% UVX->VX):** [Reclassified Dataset Log (.log)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_DeathOrALive_RECLASSIFIED_AG70.log?raw=true)
     * Primary ITT-like <br>ΔRMST: +1.15 days | 95% CI: [0.85, 1.93] | VE approx: 0.3% | Survival at 365 days: 94.4% vs 95.1% (vx vs uvx)
@@ -69,9 +72,8 @@ Every method is tested against the real dataset, a stress-test reclassification,
     * Sensitivity censoring crossover <br>ΔRMST: +0.25 days | 95% CI: [-0.01, 0.57] | VE approx: 0.1% | Survival at 365 days: 96.0% vs 96.0% (vx vs uvx)
 
 > **Bias Note:**  
-> * Primary landmark analysis is least biased: all participants remain in the comparison, though later changes in vaccination status can slightly dilute the observed effect.  
-> * Sensitivity analysis can overestimate benefit due to healthy selection bias: participants who switch groups are removed non-randomly, leaving a potentially healthier subset.
-
+> * Primary analysis is least biased: all participants stay in the comparison, though later changes in vaccination can slightly reduce the observed effect.  
+> * Sensitivity analysis may overstate benefit: removing switchers leaves a healthier subset, even though the groups remain “pure.”
 
 ---
 [🏠 Back to Home](Home)
