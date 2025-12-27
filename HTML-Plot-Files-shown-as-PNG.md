@@ -3,8 +3,6 @@
 ---
 
 ## 1. Survival Curves Comparison
-Analysis of survival probability across methodologies.
-
 <details>
 <summary>Real Data - Survival Plots</summary>
 
@@ -38,8 +36,6 @@ Analysis of survival probability across methodologies.
 ---
 
 ## 2. Delta RMST (ΔRMST)
-Absolute difference in days of life gained or lost between groups.
-
 <details>
 <summary>Real Data - Delta RMST</summary>
 
@@ -60,21 +56,9 @@ Absolute difference in days of life gained or lost between groups.
 * **Landmark (Sens. PP):** ![AE) Landmark Reclass ΔRMST PP](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_DeathOrALive_RECLASSIFIED_ΔRMST_sensitivity_PP_AG70.png?raw=true)
 </details>
 
-<details>
-<summary>Null HR=1 Simulation - Delta RMST</summary>
-
-* **Hernan:** ![AC) Sim ΔRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_SIM_AG70_DeltaRMST.png?raw=true)
-* **Dynamic CC:** ![AE) CC Sim ΔRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_SIM_AG70_Delta_RMST.png?raw=true)
-* **Pierce:** ![AE) Sim Pierce RMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_SIM_rmst_AG70.png?raw=true)
-* **Landmark (Primary ITT):** ![AE) Landmark Sim ΔRMST ITT](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_SIM_ΔRMST_primary_ITT_AG70.png?raw=true)
-* **Landmark (Sens. PP):** ![AE) Landmark Sim ΔRMST PP](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_SIM_ΔRMST_sensitivity_PP_AG70.png?raw=true)
-</details>
-
 ---
 
 ## 3. Delta-Delta RMST (ΔΔRMST)
-Comparison of ITT vs Per-Protocol bias and crossover effects.
-
 <details>
 <summary>All Delta-Delta RMST Comparison Plots</summary>
 
@@ -89,8 +73,6 @@ Comparison of ITT vs Per-Protocol bias and crossover effects.
 ---
 
 ## 4. Hazard Ratios (Dynamic CC Only)
-Instantaneous risk comparison.
-
 <details>
 <summary>Hazard Ratio Plots</summary>
 
@@ -101,8 +83,49 @@ Instantaneous risk comparison.
 
 ---
 
-## 5. Appendix: Distributions and Raw Data
+## 5. Category by Methodologies
 
+<details>
+<summary>Hernan Style Methodology</summary>
+
+* **Survival (Real):** ![AC) Survival](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_AG70_Survival_CI.png?raw=true)
+* **Survival (Reclass):** ![AC) Reclass Surv](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_DeathOrAlive_RECLASSIFIED_AG70_Survival_CI.png?raw=true)
+* **Survival (Sim):** ![AC) Sim Surv](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_SIM_AG70_Survival_CI.png?raw=true)
+* **ΔRMST (Real):** ![AC) ΔRMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_AG70_DeltaRMST.png?raw=true)
+* **ΔRMST (Reclass):** ![AC) Reclass Δ](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_DeathOrAlive_RECLASSIFIED_AG70_DeltaRMST.png?raw=true)
+* **ΔRMST (Sim):** ![AC) Sim Δ](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_SIM_AG70_DeltaRMST.png?raw=true)
+* **RMST-vu (Real):** ![AC) RMST-vu](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_AG70_RMST_vu.png?raw=true)
+</details>
+
+<details>
+<summary>Dynamic CC Methodology</summary>
+
+* **Survival (Real):** ![AE) CC Surv](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Survival.png?raw=true)
+* **ΔRMST (Real):** ![AE) CC Δ](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Delta_RMST.png?raw=true)
+* **ΔΔRMST (Real):** ![AE) CC ΔΔ](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_DeltaDelta_RMST.png?raw=true)
+* **Hazard Ratio (Real):** ![AE) HR Real](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20emperical_dynamic_CC_RMST/AE%29%20emperical_dynamic_CC_RMST_AG70_Hazard_Ratio.png?raw=true)
+* **(Repeat for Reclass/Sim as needed)**
+</details>
+
+<details>
+<summary>C.S. Pierce Methodology</summary>
+
+* **Survival (Real):** ![AE) Pierce Surv](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_survival_AG70.png?raw=true)
+* **RMST (Real):** ![AE) Pierce RMST](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_rmst_AG70.png?raw=true)
+* **Survival (Reclass):** ![AE) Pierce Reclass](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST/AE%29%20C.S.%20Pierce%20evidence%20weighted%20RMST_DeathOrAlive_RECLASSIFIED_survival_AG70.png?raw=true)
+</details>
+
+<details>
+<summary>Landmark Methodology</summary>
+
+* **Survival ITT (Real):** ![AE) Landmark ITT](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_Survival_primary_ITT_AG70.png?raw=true)
+* **ΔRMST ITT (Real):** ![AE) Landmark ΔITT](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_ΔRMST_primary_ITT_AG70.png?raw=true)
+* **ΔΔRMST (Real):** ![AE) Landmark ΔΔ](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AE%29%20Landmark_RMST/AE%29%20Landmark_full_emperical_RMST_ΔΔRMST_comparison_AG70.png?raw=true)
+</details>
+
+---
+
+## 6. Appendix: Distributions and Raw Data
 <details>
 <summary>Dose Schedules and UVX Plots</summary>
 
@@ -110,8 +133,5 @@ Instantaneous risk comparison.
 * **Interval Histogram:** ![IntervalHist](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AA%29%20simulate%20deaths%20doseschedule%20and%20bias/IntervalHist_AG70.png?raw=true)
 * **UVX Reclassified (Daily):** ![UVX Daily](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AA%29%20real_data_sim_dose_reclassified_DeathOrAlive_uvx_as_vx/AA%29%20real_data_sim_dose_reclassified_DeathOrAlive_uvx_as_vx_UVX_ALL_PCT5_AG70.png?raw=true)
 * **UVX Reclassified (Weekly):** ![UVX Weekly](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AA%29%20real_data_sim_dose_reclassified_DeathOrAlive_uvx_as_vx/AA%29%20real_data_sim_dose_reclassified_DeathOrAlive_uvx_as_vx_UVX_ALL_PCT5_WEEKLY_AG70.png?raw=true)
-* **Hernan RMST-vu (Real):** ![AC) RMST-vu](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_AG70_RMST_vu.png?raw=true)
-* **Hernan RMST-vu (Reclassified):** ![AC) RMST-vu Reclass](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_DeathOrAlive_RECLASSIFIED_AG70_RMST_vu.png?raw=true)
-* **Hernan RMST-vu (Sim):** ![AC) RMST-vu Sim](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AC%29%20hernan_style_poold_logistics_RMST/AC%29%20hernan_style_poold_logistics_RMST_SIM_AG70_RMST_vu.png?raw=true)
 * **Under Construction:** ![Under Construction](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/under%20construction.png?raw=true)
 </details>
