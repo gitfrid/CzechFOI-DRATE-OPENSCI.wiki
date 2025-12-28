@@ -21,7 +21,7 @@ The script follows the **Target Trial Emulation** framework (as championed by Mi
 
 * **Time Zero ($T_0$) Alignment:** Everyone starts the analysis at the same relative moment (`FIRST`).
 * **Eliminating Immortal Time Bias:** Vaccinated clones only "enter" the risk set at the actual moment of vaccination.
-* **Eliminating Healthy User Bias:** The +14-day buffer ensures the analysis does not credit the "forced health" of individuals who were healthy enough to walk into a clinic.
+* **Eliminating Healthy User Bias:** The +14-day buffer ensures the analysis does not credit the "forced health" of individuals.
 
 ---
 
