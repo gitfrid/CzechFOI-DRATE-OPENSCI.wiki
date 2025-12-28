@@ -7,10 +7,10 @@ The following table summarizes the Life-Days Gained (ΔRMST) per person across a
 
 | Analytical Framework | Philosophy | Real Data (FOI) | Null (HR=1) | Stress (5% Error) |
 | :--- | :--- | :--- | :--- | :--- |
-| Hernán Methode | Causal (Trial Emulation) | +17.32 Days | -0.01 Days | +6.27 Days |
-| Empirical (Historical) | Biased History (Raw) | +16.10 Days | -0.03 Days | +5.85 Days |
-| Empirical (CC) | Adjusted Reality (Matched) | +12.63 Days | -0.08 Days | +2.12 Days |
-| C.S. Peirce | Weighted Logic (Evidence) | +2.48 Days | +0.01 Days | +0.21 Days |
+| Hernán Methode | Causal (Trial Emulation) | +17.32 Days | -0.48 Days | +6.27 Days |
+| Empirical (Historical) | Biased History (Raw) | +15.10 Days | -1.23 Days | -17.47 Days |
+| Empirical (CC) | Adjusted Reality (Matched) | +14.80 Days | -1.80 Days | -20.10 Days |
+| C.S. Peirce | Weighted Logic (Evidence) | +2.49 Days | +0,324 Days | -0.747 Days |
 
 ---
 
