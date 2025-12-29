@@ -2,6 +2,8 @@
 
 ### PART I: Data Integrity Audit & Bias Quantification
 
+Abstract metrological forensic data analysis : [[Abstract Metrological Forensic Analysis of Czech Vaccination]] 
+
 Scientific metrological forensic data analysis : [[Scientific metrological forensic analysis]]
 
 
