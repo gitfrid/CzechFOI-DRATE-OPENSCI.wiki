@@ -43,7 +43,7 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with lag-period
 
 - **Full analysis script:** [AG) metrological calibration.py](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Py%20Scripts/AG%29%20metrological%20calibration.py)  
 - **Raw mortality dataset:** Vesely_106_202403141131.csv ([Download Link](https://github.com/PalackyUniversity/uzis-data-analysis/blob/main/data/Vesely_106_202403141131.tar.xz))  
-- **Plain-text forensic summary:** [scientific_metrological_forensic_analysis.txt](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AG)%20metrological%20calibration/scientific_metrological_forensic_analysis.txt)
+- **Plain-text forensic summary:** [scientific_metrological_forensic_analysis.txt](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AG%29%20metrological%20calibration/scientific_metrological_forensic_analysis.txt)
 
 ---
 
