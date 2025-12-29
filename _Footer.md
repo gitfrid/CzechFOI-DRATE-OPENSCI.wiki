@@ -2,7 +2,7 @@
 
 ### PART I: Data Integrity Audit & Bias Quantification
 
-Scientific metrological forensic data analysis :** [[Scientific metrological forensic analysis]]
+Scientific metrological forensic data analysis : [[Scientific metrological forensic analysis]]
 
 
 ### PART II: RMST Research & Methodological Comparisons
