@@ -30,7 +30,7 @@ Applying progressively longer **lag periods** (0 → 42 days) after vaccination 
 
 ### **Visual Evidence**
 
-![Scientific Metrological Forensic Analysis Plot](https://raw.githubusercontent.com/gitfrid/CzechFOI-DRATE-OPENSCI/main/Plot%20Results/AG)%20metrological%20calibration/scientific_forensic_analysis_20251228_224832.png)
+![Scientific Metrological Forensic Analysis Plot](https://raw.githubusercontent.com/gitfrid/CzechFOI-DRATE-OPENSCI/main/Plot%20Results/AG%29%20metrological%20calibration/scientific_forensic_analysis_20251228_224832.png)
 
 *(Left: RMST gain vs. background mortality · Right: RMST gain as a function of lag period by age group)*
 
