@@ -51,4 +51,4 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with lag-period
 
 The analysis provides **robust evidence that a substantial portion of apparent survival advantages** in early Czech observational comparisons is **driven by Healthy Vaccinee Bias**. While some residual signals remain, these are smaller and require cautious interpretation.  
 
-This abstract links directly to the **[full analysis (Parts I–III)](Scientific-Metrological-Forensic-Analysis-Part-I-III)** for detailed methods, results, and interpretation.
+This abstract links directly to the **[full analysis (Parts I–III)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Scientific-Metrological-Forensic-Analysis)** for detailed methods, results, and interpretation.
