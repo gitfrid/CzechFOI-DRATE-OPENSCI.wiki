@@ -24,7 +24,11 @@ Estimated RMST differences at 180 days increase proportionally with age-specific
 
 #### **2. Temporal Sensitivity: Reduction of Estimated Benefit**
 
-Applying progressively longer **lag periods** (0 → 42 days) after vaccination consistently reduces apparent RMST gains in most age groups. This demonstrates that early post-vaccination risk-set composition contributes materially to naïve survival estimates.
+Applying progressively longer **lag periods** (0 → 42 days) after vaccination consistently reduces apparent RMST gains in most age groups.  
+
+- **Immediate Post-Vaccination Bias:** The bias signal is particularly strong in the first days to weeks post-vaccination, when no biological vaccine effect on mortality is plausible, yet apparent survival advantages are largest — a classic hallmark of **Healthy Vaccinee Bias**.
+
+This demonstrates that early post-vaccination risk-set composition contributes materially to naïve survival estimates.
 
 ---
 
@@ -56,11 +60,9 @@ Right: RMST gain as a function of lag period by age group.
 
 ### **Reproducible Output**
 
-- **Full forensic results and logs:**  
-  https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/tree/main/Plot%20Results/AG)%20metrological%20calibration
+- [Full forensic results and logs](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/tree/main/Plot%20Results/AG%29%20metrological%20calibration)
 
-- **Plain-text scientific summary:**  
-  https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AG)%20metrological%20calibration/scientific_metrological_forensic_analysis.txt
+- [Plain-text scientific summary](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/AG%29%20metrological%20calibration/scientific_metrological_forensic_analysis.txt)
 
 ---
 
@@ -167,17 +169,17 @@ Non-parametric bootstrap resampling generates distributions of $\Delta \text{RMS
 
 ---
 
-### **Interpretation Notes**
+### **Residual Signals**
 
-- Absolute RMST differences are **directly affected by risk-set composition and baseline hazard**
-- Linear scaling of $\Delta \text{RMST}$ with baseline mortality indicates **selection bias**
-- Lag-period sensitivity quantifies the fraction of apparent survival advantage explained by early post-vaccination exclusion of frail individuals
+After lag adjustment, residual RMST gains remain. These are:
 
-This formulation makes explicit the **mechanical basis for absolute survival-time differences**, providing a reproducible framework for forensic bias assessment.
+- **Smaller and heterogeneous** compared with naive gains  
+- May reflect **unmeasured confounders** (comorbidities, socioeconomic status) or differences in risk-set composition  
+- **Cannot be assumed causal** — they represent a mixture of baseline differences, random variation, and potential minor biological effect
 
 ---
 
-## **Part III: Discussion and Interpretation**
+### **Part III: Discussion and Interpretation**
 
 ### **Principal Findings**
 
@@ -204,6 +206,8 @@ The analysis shows that **unadjusted survival differences substantially overstat
 
 ### **Conclusion**
 
-This metrological forensic audit demonstrates that **selection bias accounts for a significant share** of the apparent survival advantage observed in crude Czech vaccination comparisons. While residual signals persist after bias adjustment, they are substantially smaller than unadjusted estimates and cannot be assumed causal without additional, independent validation.
+This metrological forensic audit demonstrates that **selection bias accounts for a significant share** of the apparent survival advantage observed in crude Czech vaccination comparisons.  
+
+While residual signals persist after lag adjustment, they are **substantially smaller than unadjusted estimates** and **cannot be assumed causal** without additional, independent validation.
 
 ---
