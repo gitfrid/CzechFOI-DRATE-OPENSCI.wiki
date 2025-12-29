@@ -1,6 +1,6 @@
+# Abstract: Scientific Metrological Forensic Analysis of Czech Vaccination Data
 
-
-This page provides a concise overview of a **forensic metrological audit** applied to Czech national vaccination and mortality data. The analysis is not a vaccine efficacy study; rather, it rigorously quantifies **selection bias** in observational survival comparisons.
+This page provides a concise overview of a **forensic metrological audit** applied to Czech national vaccination and mortality data. The analysis is **not a vaccine efficacy study**; rather, it rigorously quantifies **selection bias** in observational survival comparisons.
 
 ---
 
@@ -11,7 +11,7 @@ To determine the extent to which observed all-cause survival advantages among va
 - **True biological protection**, or
 - **Systematic cohort-selection effects** (Healthy Vaccinee Bias)
 
-The audit uses **Restricted Mean Survival Time (RMST)** combined with lag-period sensitivity analysis and baseline mortality correlations to identify and quantify bias.
+The audit uses **Restricted Mean Survival Time (RMST)** combined with **lag-period sensitivity analysis** and **baseline mortality correlations** to identify and quantify bias.
 
 ---
 
@@ -23,11 +23,13 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with lag-period
 
 2. **Lag-Period Sensitivity**
    - Introducing a post-vaccination lag (0 → 42 days) reduces apparent RMST gains substantially across most age groups
+   - The **bias signal is particularly strong in the immediate post-vaccination period (first days to weeks)**, when no biological vaccine effect on mortality is plausible, yet apparent survival advantages are largest — a classic hallmark of **Healthy Vaccinee Bias**
    - Suggests that early post-vaccination risk-set composition explains a large portion of naive survival advantages
 
 3. **Residual Signals**
    - Some positive survival differences remain after bias adjustment
    - These residuals are smaller, heterogeneous, and **cannot be assumed causal** without independent confirmation
+   - Residual gains may reflect unmeasured confounding, timing differences, or random variation rather than biological vaccine effect
 
 ---
 
@@ -49,6 +51,8 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with lag-period
 
 ### **Conclusion**
 
-The analysis provides **robust evidence that a substantial portion of apparent survival advantages** in early Czech observational comparisons is **driven by Healthy Vaccinee Bias**. While some residual signals remain, these are smaller and require cautious interpretation.  
+The analysis provides **robust evidence that a substantial portion of apparent survival advantages** in early Czech observational comparisons is **driven by Healthy Vaccinee Bias**. The strongest bias occurs in the **first days to weeks post-vaccination**, when no biological mortality reduction is plausible.  
+
+While some residual signals remain after lag adjustment, they are **smaller, heterogeneous, and cannot be confidently interpreted as causal**.  
 
 This abstract links directly to the **[full analysis (Parts I–III)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Scientific-Metrological-Forensic-Analysis)** for detailed methods, results, and interpretation.
