@@ -4,22 +4,22 @@
 
 ## PART I: Data Integrity Audit & Bias Quantification
 
-- Abstract overview: [Abstract Metrological Forensic Analysis of Czech Vaccination Data](#)  
-- Full scientific analysis: [Scientific Metrological Forensic Analysis](#)
+- Abstract overview: [Abstract Metrological Forensic Analysis of Czech Vaccination Data](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Abstract-Metrological-Forensic-Analysis-of-Czech-Vaccination-Data)  
+- Full scientific analysis: [Scientific Metrological Forensic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Scientific-Metrological-Forensic-Analysis)
 
 ---
 
 ## PART II: RMST Research & Methodological Comparisons
 
-- AG70 results and data files: [Results and Result-Files AG70](#)  
-- Interactive HTML plots (PNG previews): [HTML Plot Files shown as PNG](#)  
-- Age 70 mortality analysis: [Age 70 Mortality Analysis Results](#)
+- AG70 results and data files: [Results and Result-Files AG70](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Results-and-Result%E2%80%90Files-AG70)  
+- Interactive HTML plots (PNG previews): [HTML Plot Files shown as PNG](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/HTML-Plot-Files-shown-as-PNG)  
+- Age 70 mortality analysis: [Age 70 Mortality Analysis Results](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Age-70-Mortality-Analysis-Results)
 
 ### Experimental Methods – Peircean Evidence-Weighted RMST
 
-- Simple explanation: [Peircean Evidence‑Weighted RMST – Simple Explanation](#)  
-- Method paper / technical details: [Peircean Evidence‑Weighted RMST – Method Paper](#)
+- Simple explanation: [Peircean Evidence‑Weighted RMST – Simple Explanation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Peircean-Evidence%E2%80%91Weighted-RMST-%E2%80%90-Simple-Explanation)  
+- Method paper / technical details: [Peircean Evidence‑Weighted RMST – Method Paper](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Peircean-Evidence%E2%80%91Weighted-RMST-%E2%80%90-Methode-Paper)
 
 ---
 
-[View GitHub Repository](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI) | [Back to Top ↑](#)
+[View GitHub Repository](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI) | [Back to Top ↑](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki)
