@@ -1,5 +1,6 @@
 # Scientific Metrological Forensic Analysis – Parts I–III
 
+**Site Under Construction!** 
 ---
 
 ## **Part I: Data Integrity Audit & Bias Quantification**
@@ -11,7 +12,5 @@ This section presents a **structured forensic audit** of Czech vaccination and m
 - Detect the degree to which **selection effects** influence observed survival advantages
 - Use RMST and sensitivity analyses to quantify bias
 - Evaluate systematic patterns across age strata
-
-**Site Under Construction!** 
 
 ---
