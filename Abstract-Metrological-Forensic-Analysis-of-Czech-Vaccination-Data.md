@@ -2,6 +2,7 @@
 
 This page provides a concise overview of a **forensic metrological audit** applied to Czech national vaccination and mortality data. The analysis is **not a vaccine efficacy study**; rather, it rigorously quantifies **selection bias** in observational survival comparisons.
 
+**Site Under Construction!** 
 ---
 
 ### **Purpose**
