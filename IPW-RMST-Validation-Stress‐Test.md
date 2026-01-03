@@ -1,5 +1,3 @@
-# IPW RMST Stress-Test Simulation
-
 This repository contains a simulation-based stress test of a **clone-censor-weighting (CCW)** restricted mean survival time (RMST) pipeline under realistic violations of target trial emulation assumptions.
 
 The goal is to answer a single, important scientific question:
