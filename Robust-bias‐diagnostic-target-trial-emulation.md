@@ -26,9 +26,7 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with **lag-peri
 
 ### **Reproducible Materials**
 
-- **Full analysis script:** [AG) HVE‑BIO Target Trial RMST Diagnostic Core.py]()  
-- **Raw mortality dataset:** Vesely_106_202403141131.csv ([Download Link](https://github.com/PalackyUniversity/uzis-data-analysis/blob/main/data/Vesely_106_202403141131.tar.xz))  
-- **Plain-text forensic summary:** [Result Summary.txt]()
+- **Full analysis script:** [AG) HVE‑BIO Target Trial RMST Diagnostic Core.py](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Py%20Scripts/AG%29%20HVE%20Target%20Trial%20RMST%20Diagnostic%20Core.py)  
 
 ---
 
