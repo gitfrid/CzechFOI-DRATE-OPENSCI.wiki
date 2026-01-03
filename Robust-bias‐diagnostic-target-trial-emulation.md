@@ -1,4 +1,4 @@
-# Abstract: Scientific Metrological Forensic Analysis of Czech Vaccination Data
+# Abstract: Robust bias-diagnostic target trial emulation
 
 
 
