@@ -2,7 +2,7 @@
 
 ---
 
-## PART I: Data Integrity Audit & Bias Quantification
+## PART I: Bias‐Diagnostic target trial emulation Audit
 
 - Abstract overview: [Abstract Robust bias‐diagnostic target trial emulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-bias%E2%80%90diagnostic-target-trial-emulation)  
 - Bias diagnostic analysis: [Bias Diagnostic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Scientific-Metrological-Forensic-Analysis)
