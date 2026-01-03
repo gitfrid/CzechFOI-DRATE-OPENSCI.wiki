@@ -18,12 +18,6 @@ The audit uses **Restricted Mean Survival Time (RMST)** combined with **lag-peri
 
 ### **Key Findings**
 
-1. **Systematic Scaling with Baseline Mortality**
-
-2. **Lag-Period Sensitivity**
-
-3. **Residual Signals**
-
 ---
 
 ### **Visual Summary**
