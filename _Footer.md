@@ -4,7 +4,7 @@
 
 ## PART I: Data Integrity Audit & Bias Quantification
 
-- Abstract overview: [Abstract Metrological Forensic Analysis of Czech Vaccination Data](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Abstract-Metrological-Forensic-Analysis-of-Czech-Vaccination-Data)  
+- Abstract overview: [Abstract Robust bias‐diagnostic target trial emulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-bias%E2%80%90diagnostic-target-trial-emulation)  
 - Full scientific analysis: [Scientific Metrological Forensic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Scientific-Metrological-Forensic-Analysis)
 
 ---
