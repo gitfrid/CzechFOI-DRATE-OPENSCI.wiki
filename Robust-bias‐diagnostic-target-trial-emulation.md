@@ -7,7 +7,7 @@
 
 ### **Purpose**
 
-To determine the extent to which observed all-cause survival advantages among vaccinated individuals reflect:
+Test compatibility of observed mortality patterns
 
 - **True biological protection**, or
 - **Systematic cohort-selection effects** (Healthy Vaccinee Bias)
