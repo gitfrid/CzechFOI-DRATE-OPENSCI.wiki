@@ -4,11 +4,11 @@
 
 ## PART I: Bias-diagnostic 
 
-- Abstract overview: [Abstract Robust bias‐diagnostic target trial emulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-bias%E2%80%90diagnostic-target-trial-emulation)  
 - Bias diagnostic analysis: [Bias Diagnostic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-Target-Trial-Emulation-Bias%E2%80%90Diagnostic-Framework)
 
-## PART I-I: IPW RMST Validation — Stress-Test Script
 - IPW RMST Stress-Test Simulation: [Clone Censor weight RMST Stress-Test simulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/IPW-RMST-Validation-Stress%E2%80%90Test)
+
+
 
 ---
 
