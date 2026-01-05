@@ -76,51 +76,76 @@ graph TD
     Frailty --> Death
 ```
 
-
-
 # 7. Empirical Tests Implemented
 
-## 7.1 Pre-Vaccination Mortality
+The pipeline implements three independent falsification tests, each exploiting temporal directionality and negative controls to probe the biology-only null hypothesis.
 
-- Mortality in a fixed window before vaccination is compared across groups defined by eventual vaccination timing.  
-- Gradients imply selection.
+### 7.1 Pre-Vaccination Mortality (Temporal Falsification)
 
-## 7.2 Lagged RMST
+**Objective:**  
+Test whether mortality in a fixed window **before** vaccination differs systematically across groups defined by **future** vaccination timing (quantiles of eventual vaccination date).
 
-- Restricted Mean Survival Time (RMST) is computed relative to vaccination, including negative lags.  
-- Biology-only models require zero effects before vaccination.
+**Implementation details:**
+- Window: typically 30 days before the median vaccination date of each quantile
+- Stratified by broad age groups (conditioning coarsely on $X = (\text{age}, \text{sex})$)
+- Comparator: either all individuals alive at the quantile date, or restricted to eventual vaccinators (depending on configuration)
+- Plots: separate figures per age group showing mortality rate vs. vaccination time quantile
 
-## 7.3 Placebo Vaccination
+**Logical implication:**  
+Under biology-only, vaccination cannot influence mortality backward in time.  
+Any systematic gradient (especially lower pre-vaccination mortality among earlier or more frequent vaccinators) falsifies the null hypothesis:
 
-- Vaccination dates are simulated using observed uptake hazards by age, sex, and calendar time.  
-- Similarity between placebo and real curves demonstrates that selection alone can explain the patterns.
+$$
+D(t < V) \perp\!\!\!\perp V \mid X
+$$
 
-# 8. Why Adjustment Cannot Fix This
+With population-scale data, even small differences are highly detectable.
 
-The dominant bias pathway is:
+### 7.2 Lagged Restricted Mean Survival Time (RMST)
 
-Vaccination <- Frailty -> Death
+**Objective:**  
+Compute Restricted Mean Survival Time (RMST) as a function of relative time since vaccination, including **negative lags**, to test temporal asymmetry.
 
+**Implementation details:**
+- RMST$_\tau$ = expected survival time over the next $\tau$ days (default $\tau = 30$ days)
+- Computed conditional on survival to the calendar day corresponding to each relative lag
+- Uses Kaplan–Meier estimator + influence-function variance (with heavy-censoring suppression)
+- Includes lags from −30 to +60 days (configurable)
+- Negative lags serve as a **negative control**: any deviation from zero effect is biologically impossible
 
-- Frailty is unobserved and cannot be conditioned away.  
-- Conditioning on being alive at vaccination time induces collider bias, often amplifying the problem rather than solving it.  
-- This is a limitation of the data-generating process, not of statistical technique.
+**Logical implication:**  
+Biology-only models require:
 
-# 9. Interpretation
+$$
+\text{RMST difference}(\text{lag} < 0) = 0
+$$
 
-**What this establishes:**
+Symmetry around lag = 0, or non-zero effects at negative lags, directly falsifies the null.
 
-- Biology-only explanations are incompatible with the data  
-- Selection bias is necessary  
-- Selection alone can reproduce observed patterns  
+### 7.3 Placebo Vaccination Process (Selection Sufficiency Test)
 
-**What it does not establish:**
+**Objective:**  
+Determine whether selection on latent health alone is sufficient to reproduce the observed RMST patterns, by simulating a placebo process with **no biological effect**.
 
-- Causal effect size  
-- Biological efficacy or harm  
+**Implementation details:**
+- Uptake hazards estimated from real data: daily probability of vaccination given alive, stratified by age group, sex, and calendar day
+- Placebo dates assigned only to **never-vaccinated** individuals (to avoid contamination by real biological effects)
+- Simulation uses discrete-time hazard model: each day, draw Bernoulli trial with estimated hazard
+- Resulting placebo vaccination dates are fed into the **exact same RMST pipeline** as real dates
+- Multiple simulations (default 5) → mean placebo curve + uncertainty bands
+- Final comparison: real RMST curve vs. placebo RMST curve (including negative lags)
 
-# 10. Summary
+**Logical implication:**  
+If the placebo RMST curve closely reproduces the shape, magnitude, and age pattern of the real curve (especially including negative-lag effects), then **selection on latent health alone** is sufficient to explain the observed patterns — no biological effect is required.
 
-- Temporal falsification, negative controls, and placebo processes together demonstrate that observed mortality patterns cannot arise from biology alone.  
-- The analysis establishes bias necessity, not causal efficacy.
+**Caveat:**  
+Placebo is restricted to never-vaccinated to preserve purity → latent frailty distribution may differ from the real vaccinated group.  
+→ **Success** (placebo ≈ real) is extremely strong evidence for selection sufficiency  
+→ **Partial failure** (placebo weaker) leaves ambiguity (selection + biology vs. different U distribution)
 
+Together, these three tests form a **triangulation**:
+- Pre-vaccination mortality → proves bias necessity  
+- Negative-lag RMST → confirms temporal directionality violation  
+- Placebo match → assesses whether selection is quantitatively sufficient
+
+No single test is dispositive on its own, but the joint pattern is extremely difficult to explain without invoking selection on unobserved health/frailty.
