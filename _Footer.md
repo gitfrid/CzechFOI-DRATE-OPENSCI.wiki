@@ -2,7 +2,7 @@
 
 ---
 
-## PART I: Bias-diagnostic target trial emulation
+## PART I: Bias-diagnostic 
 
 - Abstract overview: [Abstract Robust bias‐diagnostic target trial emulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-bias%E2%80%90diagnostic-target-trial-emulation)  
 - Bias diagnostic analysis: [Bias Diagnostic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-Target-Trial-Emulation-Bias%E2%80%90Diagnostic-Framework)
