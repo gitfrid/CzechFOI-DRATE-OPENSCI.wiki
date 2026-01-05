@@ -107,7 +107,7 @@ With population-scale data, even small systematic differences are highly detecta
 Compute Restricted Mean Survival Time (RMST) as a function of relative time since vaccination, including **negative lags**, to test temporal asymmetry.
 
 **Implementation details:**
-- RMST$_\tau$ = expected survival time over the next $\tau$ days (default $\tau = 30$ days)
+- **RMSTₜ** = expected survival time over the next **τ** days (default τ = 30 days)
 - Computed conditional on survival to the calendar day corresponding to each relative lag
 - Uses Kaplan–Meier estimator + influence-function variance (with heavy-censoring suppression when prop censored > 50%)
 - Includes lags from −30 to +60 days (configurable)
