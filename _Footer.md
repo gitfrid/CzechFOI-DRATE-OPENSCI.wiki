@@ -6,8 +6,6 @@
 
 - Bias-Necessity RMST Audit: [Methodological Framework Bias Necessity via Biology only Falsification](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Methodological-Framework-Bias-Necessity-via-Biology-only-Falsification)
 
-- IPW RMST Stress-Test Simulation: [Clone Censor weight RMST Stress-Test simulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/IPW-RMST-Validation-Stress%E2%80%90Test)
-
 ---
 
 ## PART II: RMST Research & Methodological Comparisons
@@ -15,6 +13,8 @@
 - AG70 results and data files: [Results and Result-Files AG70](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Results-and-Result%E2%80%90Files-AG70)  
 - Interactive HTML plots (PNG previews): [HTML Plot Files shown as PNG](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/HTML-Plot-Files-shown-as-PNG)  
 - Age 70 mortality analysis: [Age 70 Mortality Analysis Results](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Age-70-Mortality-Analysis-Results)
+
+- IPW RMST Stress-Test Simulation: [Clone Censor weight RMST Stress-Test simulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/IPW-RMST-Validation-Stress%E2%80%90Test)
 
 ### Experimental Methods – Peircean Evidence-Weighted RMST
 
