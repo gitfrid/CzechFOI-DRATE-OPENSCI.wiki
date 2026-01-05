@@ -1,4 +1,3 @@
-# Methodological Framework: Bias Necessity via Biology-Only Falsification
 
 ## 1. Scientific Aim
 
