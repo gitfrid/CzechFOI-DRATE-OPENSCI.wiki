@@ -4,7 +4,7 @@
 
 ## PART I: Bias-diagnostic 
 
-- Bias-Necessity RMST Audit: [Bias Diagnostic Analysis](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Robust-Target-Trial-Emulation-Bias%E2%80%90Diagnostic-Framework)
+- Bias-Necessity RMST Audit: [Methodological Framework Bias Necessity via Biology only Falsification](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Methodological-Framework-Bias-Necessity-via-Biology-only-Falsification)
 
 - IPW RMST Stress-Test Simulation: [Clone Censor weight RMST Stress-Test simulation](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/IPW-RMST-Validation-Stress%E2%80%90Test)
 
