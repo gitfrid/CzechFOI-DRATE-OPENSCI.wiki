@@ -88,7 +88,7 @@ Test whether mortality in a fixed window **before** vaccination differs systemat
 **Implementation details:**
 - Window: typically 30 days before the median vaccination date of each quantile
 - Stratified by broad age groups (conditioning coarsely on $X = (\text{age}, \text{sex})$)
-- Comparator: either all individuals alive at the quantile date, or restricted to eventual vaccinators (depending on configuration)
+- Comparator: either all individuals alive at the quantile date, or restricted to eventual vaccinators (configurable)
 - Plots: separate figures per age group showing mortality rate vs. vaccination time quantile
 
 **Logical implication:**  
@@ -99,7 +99,7 @@ $$
 D(t < V) \perp\!\!\!\perp V \mid X
 $$
 
-With population-scale data, even small differences are highly detectable.
+With population-scale data, even small systematic differences are highly detectable.
 
 ### 7.2 Lagged Restricted Mean Survival Time (RMST)
 
@@ -109,7 +109,7 @@ Compute Restricted Mean Survival Time (RMST) as a function of relative time sinc
 **Implementation details:**
 - RMST$_\tau$ = expected survival time over the next $\tau$ days (default $\tau = 30$ days)
 - Computed conditional on survival to the calendar day corresponding to each relative lag
-- Uses Kaplan–Meier estimator + influence-function variance (with heavy-censoring suppression)
+- Uses Kaplan–Meier estimator + influence-function variance (with heavy-censoring suppression when prop censored > 50%)
 - Includes lags from −30 to +60 days (configurable)
 - Negative lags serve as a **negative control**: any deviation from zero effect is biologically impossible
 
@@ -149,3 +149,45 @@ Together, these three tests form a **triangulation**:
 - Placebo match → assesses whether selection is quantitatively sufficient
 
 No single test is dispositive on its own, but the joint pattern is extremely difficult to explain without invoking selection on unobserved health/frailty.
+
+# 8. Why Conventional Adjustment Cannot Eliminate This Bias
+
+The dominant bias pathway is:
+
+**Vaccination ← Frailty → Death**
+
+- Frailty ($U$) is unobserved and multidimensional  
+- Conditioning on survival to vaccination time opens a collider  
+- Age and sex are insufficient to block the path
+
+This is a **structural feature** of the data-generating process — not a limitation of the chosen estimator.
+
+Conventional regression-based adjustment, propensity score methods, or even machine-learning-based balancing cannot close this backdoor path without heroic assumptions about the distribution of $U$ given $X$.
+
+# 9. Interpretation – What We Can and Cannot Claim
+
+**We can rigorously claim:**
+
+- Any biologically plausible model in which vaccination affects mortality **only after** exposure is incompatible with the data  
+- Selection on latent health (or equivalent non-biological bias) is **necessary**  
+- Selection alone is **sufficient** to generate patterns of this magnitude (if placebo ≈ real)
+
+**We cannot claim:**
+
+- The true causal effect size of vaccination on mortality  
+- Net benefit or net harm of vaccination  
+- Exact percentage decomposition of bias vs biology  
+- That selection is the only possible non-biological explanation (other reporting/timing biases remain possible, though less plausible)
+
+This is **partial identification** — ruling out an entire class of explanations (biology-only), not point-identifying a single parameter.
+
+# 10. Summary
+
+Temporal falsification + negative controls + placebo process together demonstrate that the observed mortality patterns **cannot** arise from biology alone under any reasonable assumptions.
+
+This is **not** a vaccine effectiveness study.  
+It is a demonstration of **bias necessity** and **selection sufficiency** using structural logic, temporal constraints, and negative controls.
+
+The analysis remains agnostic about the magnitude and direction of any true biological effect — it only shows that **something else** (selection on latent health) must be present and is capable of explaining the vast majority of the observed association.
+
+**Current date reference:** January 05, 2026
