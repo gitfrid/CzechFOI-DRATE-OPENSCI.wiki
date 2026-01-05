@@ -190,4 +190,9 @@ It is a demonstration of **bias necessity** and **selection sufficiency** using 
 
 The analysis remains agnostic about the magnitude and direction of any true biological effect — it only shows that **something else** (selection on latent health) must be present and is capable of explaining the vast majority of the observed association.
 
-**Current date reference:** January 05, 2026
+
+References / Further Reading  
+- Hernán & Robins – Causal Inference: What If  
+- Robins – Structural nested models and g-estimation  
+- Pearl – The Book of Why (negative controls, backdoor paths)
+
