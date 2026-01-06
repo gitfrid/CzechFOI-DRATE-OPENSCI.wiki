@@ -1,5 +1,6 @@
 # Quick Run Results – Bias-Necessity RMST Audit (3% Sample)
 
+## **Under Construction!**
 This page explains the preliminary results from the **quick test run** (3% sample of the Czech mortality-vaccination registry data, ~330,851 rows).  
 The quick run is fast (~minutes) and already gives a very clear signal — the **full run** (100% data) will have tighter uncertainty, more precise placebo bands, and potentially stronger patterns.
 
