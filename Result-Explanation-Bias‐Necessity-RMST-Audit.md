@@ -23,11 +23,11 @@ The quick run is fast (~minutes) and already gives a very clear signal — the *
 
 **Note**: Shaded areas in plots indicate unreliable regions (small risk sets <50 or censored >50%).
 
-## 1. Pre-Vaccination Mortality – Strongest Signal of Selection Bias
+## 1. Pre-Vaccination Mortality – Strong Signal of Selection Bias
 
 **What the plot shows**:
 
-- Early vaccination quantiles (people vaccinated very early, e.g., Feb–March 2021) have **much higher** mortality in the **30 days before** vaccination compared to later groups or the comparator (eventual vaccinators alive at that time).
+- Early vaccination quantiles (people vaccinated very early, e.g., Feb–March 2021) show **much higher** mortality in the **30 days before** vaccination compared to later groups or the comparator (eventual vaccinators alive at that time).
 - Example from table: Quantile 1 → 0.001623 mortality rate (vaccinated) vs. **0.0** (comparator).
 - After the first few quantiles, vaccinated pre-vax mortality **drops sharply** and becomes nearly identical to the comparator (~0).
 
@@ -37,12 +37,12 @@ The quick run is fast (~minutes) and already gives a very clear signal — the *
 <!-- Placeholder: Insert full-run plot path here after completion -->
 
 **Interpretation**:
-This is a **classic healthy user / frailty selection bias** pattern.  
+This pattern strongly suggests **healthy user / frailty selection bias**.  
 - Earliest vaccinators are **sicker** (higher pre-vax mortality) → they seek protection because they are vulnerable.
 - Once high-risk individuals are vaccinated, later groups are healthier → pre-vax mortality collapses.
-- Biology alone **cannot explain** higher mortality **before** vaccination.
+- This is **biologically impossible** under any model where vaccination affects mortality only after exposure.
 
-→ **Strong falsification** of biology-only model — selection bias is **necessary**.
+→ This provides **compelling evidence** that selection on latent health is **necessary** to explain the data.
 
 ## 2. Real vs Placebo RMST Curves – Selection Appears Sufficient
 
@@ -58,9 +58,9 @@ This is a **classic healthy user / frailty selection bias** pattern.
 <!-- Placeholder: Insert full-run plot path here after completion -->
 
 **Interpretation**:
-The **placebo** (fake vaccination dates drawn from real uptake hazards, assigned only to never-vaccinated people) **reproduces almost the entire real curve** — including the biologically impossible high values at **negative lags** and the post-vaccination decline.
+The **placebo** (fake vaccination dates drawn from real uptake hazards, assigned only to never-vaccinated people) **closely reproduces** the real curve — including the biologically impossible high values at **negative lags** and the post-vaccination decline.
 
-→ This is **very strong evidence** that **selection on latent health/frailty alone** is **sufficient** to explain the observed mortality pattern. No biological effect is required to produce this shape.
+→ This provides **strong evidence** that **selection on latent health/frailty alone** is **quantitatively sufficient** to generate the observed mortality pattern. No biological effect is required to produce this shape.
 
 ## 3. RMST Difference (Real − Placebo) – Placebo Explains Most of the Pattern
 
@@ -80,17 +80,17 @@ The **placebo** (fake vaccination dates drawn from real uptake hazards, assigned
 - After lag 0, the difference **shrinks dramatically** and becomes very small.
 - Overall: **Placebo explains ~90–95% of the real pattern** even in this 3% sample.
 
-→ Selection bias alone accounts for **almost all** the observed "benefit" — biology-only is not needed.
+→ This supports the conclusion that **selection bias alone** accounts for almost all the observed "benefit" — biology-only is not needed.
 
 ## Quick Run Verdict
 
 Even with only **3% of the data**, the results are **extremely clear**:
 
-1. **Pre-vaccination mortality gradient** → proves **bias necessity** (healthy user / frailty selection is happening).
-2. **Negative-lag RMST** → proves **temporal directionality violation** (mortality "benefit" appears before vaccination — biologically impossible).
-3. **Placebo almost perfectly reproduces the real curve** → proves **selection sufficiency** (latent health selection alone can generate this pattern).
+1. **Pre-vaccination mortality gradient** → provides compelling evidence that **selection bias is necessary** (healthy user / frailty selection is present).
+2. **Negative-lag RMST** → demonstrates a **temporal directionality violation** (mortality "benefit" appears before vaccination — biologically impossible).
+3. **Placebo closely reproduces the real curve** → shows that **selection on latent health alone** is **quantitatively sufficient** to explain the pattern.
 
-**Biology-only model is falsified** — selection on unobserved health/frailty is **necessary** and **quantitatively sufficient** to explain the vast majority of the observed mortality pattern.
+**Biology-only explanations are incompatible** with the data — selection on unobserved health/frailty is **necessary** and appears **sufficient** to account for the vast majority of the observed mortality pattern.
 
 ## What to Expect from the Full Run
 
