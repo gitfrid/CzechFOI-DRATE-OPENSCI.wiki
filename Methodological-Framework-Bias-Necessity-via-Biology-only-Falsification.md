@@ -1,3 +1,4 @@
+# Methodological Framework: Bias-Necessity via Biology-only Falsification
 
 ## 1. Scientific Aim
 
@@ -5,13 +6,11 @@ This analysis does **not** estimate the causal effect of vaccination on mortalit
 
 Instead, it addresses a logically prior question:
 
-> Are the observed mortality patterns compatible with any biologically plausible process in which vaccination affects mortality only after exposure?
+> Are the observed mortality patterns compatible with any biologically plausible process in which vaccination affects mortality **only after** exposure?
 
 If not, **selection or another non-biological bias must exist**, regardless of effect size.
 
 This is a **model falsification problem**, not an estimation problem.
-
----
 
 ## 2. Why This Is Possible with Limited Covariates
 
@@ -24,8 +23,6 @@ Although only age and sex are observed, the data contain strong temporal informa
 
 Temporal structure allows falsification of entire causal models without heavy covariate adjustment.
 
----
-
 ## 3. Biology-Only Null Hypothesis
 
 Under a biology-only data-generating process:
@@ -34,8 +31,6 @@ Under a biology-only data-generating process:
 - future vaccination is independent of past death, given age and sex  
 
 Systematic pre-vaccination mortality differences violate this hypothesis.
-
----
 
 ## 4. Relation to Target Trial Logic (Hernán & Robins)
 
@@ -46,8 +41,6 @@ Instead, it tests whether the **exchangeability required for such a trial** is e
 
 If pre-vaccination mortality differs by future vaccination status, no target trial emulation can recover a causal effect without unverifiable assumptions.
 
----
-
 ## 5. Negative Control Reasoning
 
 Two biologically guaranteed negative controls are used:
@@ -57,13 +50,9 @@ Two biologically guaranteed negative controls are used:
 
 Any association in these controls falsifies biology-only explanations.
 
----
-
 ## 6. Causal Graphs
 
 ### 6.1 Biology-Only Model
-
-
 
 ```mermaid
 graph TD
@@ -76,7 +65,7 @@ graph TD
     Frailty --> Death
 ```
 
-# 7. Empirical Tests Implemented
+## 7. Empirical Tests Implemented
 
 The pipeline implements three independent falsification tests, each exploiting temporal directionality and negative controls to probe the biology-only null hypothesis.
 
@@ -132,7 +121,7 @@ Determine whether selection on latent health alone is sufficient to reproduce th
 - Placebo dates assigned only to **never-vaccinated** individuals (to avoid contamination by real biological effects)
 - Simulation uses discrete-time hazard model: each day, draw Bernoulli trial with estimated hazard
 - Resulting placebo vaccination dates are fed into the **exact same RMST pipeline** as real dates
-- Multiple simulations (default 5) → mean placebo curve + uncertainty bands
+- Multiple simulations (default 3) → mean placebo curve + uncertainty bands
 - Final comparison: real RMST curve vs. placebo RMST curve (including negative lags)
 
 **Logical implication:**  
@@ -150,7 +139,7 @@ Together, these three tests form a **triangulation**:
 
 No single test is dispositive on its own, but the joint pattern is extremely difficult to explain without invoking selection on unobserved health/frailty.
 
-# 8. Why Conventional Adjustment Cannot Eliminate This Bias
+## 8. Why Conventional Adjustment Cannot Eliminate This Bias
 
 The dominant bias pathway is:
 
@@ -164,7 +153,7 @@ This is a **structural feature** of the data-generating process — not a limita
 
 Conventional regression-based adjustment, propensity score methods, or even machine-learning-based balancing cannot close this backdoor path without heroic assumptions about the distribution of $U$ given $X$.
 
-# 9. Interpretation – What We Can and Cannot Claim
+## 9. Interpretation – What We Can and Cannot Claim
 
 **We can rigorously claim:**
 
@@ -181,7 +170,7 @@ Conventional regression-based adjustment, propensity score methods, or even mach
 
 This is **partial identification** — ruling out an entire class of explanations (biology-only), not point-identifying a single parameter.
 
-# 10. Summary
+## 10. Summary
 
 Temporal falsification + negative controls + placebo process together demonstrate that the observed mortality patterns **cannot** arise from biology alone under any reasonable assumptions.
 
@@ -190,9 +179,7 @@ It is a demonstration of **bias necessity** and **selection sufficiency** using 
 
 The analysis remains agnostic about the magnitude and direction of any true biological effect — it only shows that **something else** (selection on latent health) must be present and is capable of explaining the vast majority of the observed association.
 
-
-References / Further Reading  
-- Hernán & Robins – Causal Inference: What If  
+**References / Further Reading**  
+- Hernán & Robins – *Causal Inference: What If*  
 - Robins – Structural nested models and g-estimation  
-- Pearl – The Book of Why (negative controls, backdoor paths)
-
+- Pearl – *The Book of Why* (negative controls, backdoor paths)
