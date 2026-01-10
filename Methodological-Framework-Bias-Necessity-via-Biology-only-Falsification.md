@@ -39,11 +39,8 @@ Under a biology-only data-generating process:
 Systematic pre-vaccination mortality differences violate this hypothesis.  
 Formally:
 
-$$
-D(t < V) \perp\!\!\!\perp V \mid X
-$$
-
-where \(X = (\text{age}, \text{sex})\).
+- Death before vaccination is independent of vaccination timing, given age and sex  
+- In symbols: `D(t < V) ⟂ V | X`, where `X = (age, sex)`
 
 ---
 
@@ -119,19 +116,14 @@ Compute RMST as a function of time since vaccination, including **negative lags*
 
 **Implementation details:**
 
-- RMSTₜ = expected survival over next **τ** days (default τ = 30)  
+- RMST at time t = expected survival over next 30 days  
 - Conditional on survival to calendar day of each relative lag  
 - Kaplan–Meier estimator + influence-function variance; censoring >50% suppressed  
-- Lags: −30 to +60 days (configurable)  
+- Lags: -30 to +60 days (configurable)  
 
 **Logical implication:**  
-Biology-only models require:
-
-$$
-\text{RMST difference}(\text{lag} < 0) = 0
-$$
-
-Non-zero effects at negative lags directly falsify the null.
+Biology-only models require that RMST differences for negative lags equal zero.  
+Any deviation at negative lags directly falsifies the null.
 
 ---
 
@@ -165,15 +157,13 @@ Assess whether selection on latent health alone can reproduce observed RMST patt
 
 ---
 
-## 8. Limitations of Conventional Adjustment
+## 8. Structural Bias Considerations
 
-The backdoor path **Vaccination ← Frailty → Death** cannot be blocked by:
+The dominant non-biological bias pathway is **selection on latent frailty**, which affects both vaccination timing and mortality risk.
 
-- Age and sex  
-- Regression or propensity score adjustment  
-- Machine-learning-based covariate balancing  
+Conditioning on survival to vaccination time induces **collider bias**. Adjustment for age and sex alone is insufficient to block this pathway because frailty is **multidimensional and unobserved**.
 
-Without heroic assumptions on unobserved frailty, conventional adjustment **cannot eliminate this bias**.
+This bias is a **structural feature of the data-generating process**, not a limitation of any particular estimator. Conventional regression adjustment, propensity scores, or machine-learning–based covariate balancing **cannot eliminate this bias** without strong and unverifiable assumptions.
 
 ---
 
