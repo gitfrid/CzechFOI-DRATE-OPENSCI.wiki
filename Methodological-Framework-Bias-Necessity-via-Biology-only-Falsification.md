@@ -163,7 +163,9 @@ The dominant non-biological bias pathway is **selection on latent frailty**, whi
 
 Conditioning on survival to vaccination time induces **collider bias**. Adjustment for age and sex alone is insufficient to block this pathway because frailty is **multidimensional and unobserved**.
 
-This bias is a **structural feature of the data-generating process**, not a limitation of any particular estimator. Conventional regression adjustment, propensity scores, or machine-learning–based covariate balancing **cannot eliminate this bias** without strong and unverifiable assumptions.
+This bias is a **structural feature of the data-generating process**, not a limitation of any particular estimator. Conventional regression adjustment, propensity scores, or machine-learning–based covariate balancing **cannot eliminate this bias** without strong and unverifiable assumptions. 
+
+This is precisely the kind of problem that C.S. Peirce warned about over a century ago: inference from non-random samples can produce fundamentally misleading conclusions.
 
 ---
 
