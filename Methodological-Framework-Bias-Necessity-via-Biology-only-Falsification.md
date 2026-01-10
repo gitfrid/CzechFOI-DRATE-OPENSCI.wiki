@@ -1,4 +1,4 @@
-# Methodological Framework: Bias-Necessity via Biology-only Falsification
+# Methods Appendix: Temporal Falsification of Biology-Only Models via Negative Controls
 
 ## 1. Scientific Aim
 
@@ -10,7 +10,10 @@ Instead, it addresses a logically prior question:
 
 If not, **selection or another non-biological bias must exist**, regardless of effect size.
 
-This is a **model falsification problem**, not an estimation problem.
+This is a **model falsification problem**, not an estimation problem.  
+All claims are restricted to *ruling out biology-only explanations*, not quantifying effect sizes.
+
+---
 
 ## 2. Why This Is Possible with Limited Covariates
 
@@ -21,34 +24,51 @@ Although only age and sex are observed, the data contain strong temporal informa
 - pre-exposure mortality  
 - time-varying vaccination uptake  
 
-Temporal structure allows falsification of entire causal models without heavy covariate adjustment.
+Temporal structure allows falsification of entire causal models without heavy covariate adjustment.  
+We are testing **exchangeability assumptions** necessary for causal inference, not estimating effects directly.
+
+---
 
 ## 3. Biology-Only Null Hypothesis
 
 Under a biology-only data-generating process:
 
-- vaccination cannot affect mortality before it occurs  
-- future vaccination is independent of past death, given age and sex  
+- Vaccination cannot affect mortality **before** it occurs  
+- Future vaccination is independent of past death, conditional on age and sex  
 
-Systematic pre-vaccination mortality differences violate this hypothesis.
+Systematic pre-vaccination mortality differences violate this hypothesis.  
+Formally:
 
-## 4. Relation to Target Trial Logic (Hernán & Robins)
+$$
+D(t < V) \perp\!\!\!\perp V \mid X
+$$
+
+where \(X = (\text{age}, \text{sex})\).
+
+---
+
+## 4. Relation to Target Trial Logic
 
 A target trial would randomize vaccination at time *t* and follow individuals forward.
 
-This analysis does **not** emulate that trial to estimate an effect.  
+This analysis does **not** emulate that trial to estimate a causal effect.  
 Instead, it tests whether the **exchangeability required for such a trial** is empirically plausible.
 
-If pre-vaccination mortality differs by future vaccination status, no target trial emulation can recover a causal effect without unverifiable assumptions.
+- If pre-vaccination mortality differs by future vaccination status, no target trial emulation can recover a causal effect without unverifiable assumptions.
+- We explicitly highlight that **this is a falsification test**, not a causal estimate.
+
+---
 
 ## 5. Negative Control Reasoning
 
 Two biologically guaranteed negative controls are used:
 
-- mortality **before** vaccination  
-- **placebo vaccination dates** with no biological effect  
+- Mortality **before** vaccination  
+- **Placebo vaccination dates** with no biological effect  
 
 Any association in these controls falsifies biology-only explanations.
+
+---
 
 ## 6. Causal Graphs
 
@@ -65,42 +85,44 @@ graph TD
     Frailty --> Death
 ```
 
+This illustrates the dominant **selection bias pathway**:  
+**Vaccination ← Frailty → Death**
+
+---
+
 ## 7. Empirical Tests Implemented
 
-The pipeline implements three independent falsification tests, each exploiting temporal directionality and negative controls to probe the biology-only null hypothesis.
+Three independent falsification tests exploit temporal directionality and negative controls to probe the biology-only null hypothesis.
 
 ### 7.1 Pre-Vaccination Mortality (Temporal Falsification)
 
 **Objective:**  
-Test whether mortality in a fixed window **before** vaccination differs systematically across groups defined by **future** vaccination timing (quantiles of eventual vaccination date).
+Test whether mortality in a fixed window **before** vaccination differs systematically across groups defined by **future** vaccination timing.
 
 **Implementation details:**
-- Window: typically 30 days before the median vaccination date of each quantile
-- Stratified by broad age groups (conditioning coarsely on $X = (\text{age}, \text{sex})$)
-- Comparator: either all individuals alive at the quantile date, or restricted to eventual vaccinators (configurable)
-- Plots: separate figures per age group showing mortality rate vs. vaccination time quantile
 
-**Logical implication:**  
-Under biology-only, vaccination cannot influence mortality backward in time.  
-Any systematic gradient (especially lower pre-vaccination mortality among earlier or more frequent vaccinators) falsifies the null hypothesis:
+- Window: typically 30 days before the median vaccination date of each quantile  
+- Stratified by broad age groups  
+- Comparator: all individuals alive at the quantile date, or restricted to eventual vaccinators (configurable)  
+- Plots: separate figures per age group showing mortality rate vs. vaccination time quantile  
 
-$$
-D(t < V) \perp\!\!\!\perp V \mid X
-$$
+**Interpretation:**  
+Any systematic pre-vaccination gradient falsifies the biology-only null.  
+Population-scale data make even small deviations detectable.
 
-With population-scale data, even small systematic differences are highly detectable.
+---
 
 ### 7.2 Lagged Restricted Mean Survival Time (RMST)
 
 **Objective:**  
-Compute Restricted Mean Survival Time (RMST) as a function of relative time since vaccination, including **negative lags**, to test temporal asymmetry.
+Compute RMST as a function of time since vaccination, including **negative lags**, to test temporal asymmetry.
 
 **Implementation details:**
-- **RMSTₜ** = expected survival time over the next **τ** days (default τ = 30 days)
-- Computed conditional on survival to the calendar day corresponding to each relative lag
-- Uses Kaplan–Meier estimator + influence-function variance (with heavy-censoring suppression when prop censored > 50%)
-- Includes lags from −30 to +60 days (configurable)
-- Negative lags serve as a **negative control**: any deviation from zero effect is biologically impossible
+
+- RMSTₜ = expected survival over next **τ** days (default τ = 30)  
+- Conditional on survival to calendar day of each relative lag  
+- Kaplan–Meier estimator + influence-function variance; censoring >50% suppressed  
+- Lags: −30 to +60 days (configurable)  
 
 **Logical implication:**  
 Biology-only models require:
@@ -109,77 +131,80 @@ $$
 \text{RMST difference}(\text{lag} < 0) = 0
 $$
 
-Symmetry around lag = 0, or non-zero effects at negative lags, directly falsifies the null.
+Non-zero effects at negative lags directly falsify the null.
+
+---
 
 ### 7.3 Placebo Vaccination Process (Selection Sufficiency Test)
 
 **Objective:**  
-Determine whether selection on latent health alone is sufficient to reproduce the observed RMST patterns, by simulating a placebo process with **no biological effect**.
+Assess whether selection on latent health alone can reproduce observed RMST patterns, using simulated **placebo vaccination dates**.
 
 **Implementation details:**
-- Uptake hazards estimated from real data: daily probability of vaccination given alive, stratified by age group, sex, and calendar day
-- Placebo dates assigned only to **never-vaccinated** individuals (to avoid contamination by real biological effects)
-- Simulation uses discrete-time hazard model: each day, draw Bernoulli trial with estimated hazard
-- Resulting placebo vaccination dates are fed into the **exact same RMST pipeline** as real dates
-- Multiple simulations (default 3) → mean placebo curve + uncertainty bands
-- Final comparison: real RMST curve vs. placebo RMST curve (including negative lags)
 
-**Logical implication:**  
-If the placebo RMST curve closely reproduces the shape, magnitude, and age pattern of the real curve (especially including negative-lag effects), then **selection on latent health alone** is sufficient to explain the observed patterns — no biological effect is required.
+- Uptake hazards estimated from real data (daily probability conditional on age, sex, calendar day)  
+- Placebo dates assigned only to **never-vaccinated** individuals  
+- Simulation: discrete-time Bernoulli hazard model  
+- Multiple simulations (default 3) → mean placebo curve + uncertainty bands  
+- Comparison: real RMST vs. placebo RMST, including negative lags  
 
-**Caveat:**  
-Placebo is restricted to never-vaccinated to preserve purity → latent frailty distribution may differ from the real vaccinated group.  
-→ **Success** (placebo ≈ real) is extremely strong evidence for selection sufficiency  
-→ **Partial failure** (placebo weaker) leaves ambiguity (selection + biology vs. different U distribution)
+**Interpretation:**  
 
-Together, these three tests form a **triangulation**:
-- Pre-vaccination mortality → proves bias necessity  
-- Negative-lag RMST → confirms temporal directionality violation  
-- Placebo match → assesses whether selection is quantitatively sufficient
+- If placebo ≈ real, selection alone suffices to explain patterns  
+- Partial mismatch leaves ambiguity (selection + biology vs different frailty distribution)
 
-No single test is dispositive on its own, but the joint pattern is extremely difficult to explain without invoking selection on unobserved health/frailty.
+---
 
-## 8. Why Conventional Adjustment Cannot Eliminate This Bias
+### 7.4 Triangulation Logic
 
-The dominant bias pathway is:
+- **Pre-vaccination mortality:** proves bias necessity  
+- **Negative-lag RMST:** confirms temporal directionality violation  
+- **Placebo process:** tests whether selection is sufficient  
 
-**Vaccination ← Frailty → Death**
+**No single test is dispositive**, but the joint pattern strongly supports the presence of non-biological selection.
 
-- Frailty ($U$) is unobserved and multidimensional  
-- Conditioning on survival to vaccination time opens a collider  
-- Age and sex are insufficient to block the path
+---
 
-This is a **structural feature** of the data-generating process — not a limitation of the chosen estimator.
+## 8. Limitations of Conventional Adjustment
 
-Conventional regression-based adjustment, propensity score methods, or even machine-learning-based balancing cannot close this backdoor path without heroic assumptions about the distribution of $U$ given $X$.
+The backdoor path **Vaccination ← Frailty → Death** cannot be blocked by:
 
-## 9. Interpretation – What We Can and Cannot Claim
+- Age and sex  
+- Regression or propensity score adjustment  
+- Machine-learning-based covariate balancing  
 
-**We can rigorously claim:**
+Without heroic assumptions on unobserved frailty, conventional adjustment **cannot eliminate this bias**.
 
-- Any biologically plausible model in which vaccination affects mortality **only after** exposure is incompatible with the data  
-- Selection on latent health (or equivalent non-biological bias) is **necessary**  
-- Selection alone is **sufficient** to generate patterns of this magnitude (if placebo ≈ real)
+---
+
+## 9. Interpretation
+
+**We can claim:**
+
+- Biology-only models are incompatible with the data  
+- Selection on latent health is **necessary**  
+- Selection alone is often **sufficient** to reproduce observed patterns  
 
 **We cannot claim:**
 
-- The true causal effect size of vaccination on mortality  
-- Net benefit or net harm of vaccination  
-- Exact percentage decomposition of bias vs biology  
-- That selection is the only possible non-biological explanation (other reporting/timing biases remain possible, though less plausible)
+- The true causal effect size  
+- Net benefit/harm of vaccination  
+- Exact decomposition of bias vs biology  
+- That selection is the only possible non-biological explanation  
 
-This is **partial identification** — ruling out an entire class of explanations (biology-only), not point-identifying a single parameter.
+This is **partial identification**, ruling out a class of models rather than point-estimating parameters.
+
+---
 
 ## 10. Summary
 
-Temporal falsification + negative controls + placebo process together demonstrate that the observed mortality patterns **cannot** arise from biology alone under any reasonable assumptions.
+Temporal falsification, negative controls, and placebo simulations demonstrate that observed mortality patterns **cannot** arise from biology alone.  
 
-This is **not** a vaccine effectiveness study.  
-It is a demonstration of **bias necessity** and **selection sufficiency** using structural logic, temporal constraints, and negative controls.
-
-The analysis remains agnostic about the magnitude and direction of any true biological effect — it only shows that **something else** (selection on latent health) must be present and is capable of explaining the vast majority of the observed association.
+This is **not a vaccine effectiveness study**.  
+It is a demonstration of **bias necessity** and **selection sufficiency**, grounded in structural logic, temporal constraints, and negative controls.
 
 **References / Further Reading**  
+
 - Hernán & Robins – *Causal Inference: What If*  
 - Robins – Structural nested models and g-estimation  
 - Pearl – *The Book of Why* (negative controls, backdoor paths)
