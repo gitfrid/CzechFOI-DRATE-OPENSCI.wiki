@@ -1,4 +1,4 @@
-# Methods Appendix: Temporal Falsification of Biology-Only Models via Negative Controls
+## Methods Apendix: Temporal Falsification of Biology-Only Models via Negative Controls
 
 ## 1. Scientific Aim
 
