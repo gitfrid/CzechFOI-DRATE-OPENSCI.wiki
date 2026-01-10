@@ -1,6 +1,6 @@
 # Preliminary Results: Bias-Necessity RMST Audit (0.5% Pilot Run)
 
-**Under Construction!** This page summarizes the preliminary findings from a **diagnostic test run** (0.5% sample of the Czech mortality-vaccination registry, ~$n=54,065$).  
+**Under Construction!** This page summarizes the preliminary findings from a **diagnostic test run** (0.5% sample of the Czech mortality-vaccination registry, ~n=54,065).  
 While this pilot run provides a robust initial signal, the **full run** (100% data) will be required to minimize stochastic noise, stabilize placebo confidence bands, and confirm these emerging patterns with high precision.
 
 **Run Summary** (from `run_info.json`):  
