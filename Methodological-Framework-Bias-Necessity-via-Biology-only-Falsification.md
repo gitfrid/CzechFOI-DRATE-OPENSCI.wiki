@@ -1,4 +1,4 @@
-## Methods Apendix: Temporal Falsification of Biology-Only Models via Negative Controls
+## Methods Appendix: Temporal Falsification of Biology-Only Models via Negative Controls
 
 ## 1. Scientific Aim
 
@@ -74,19 +74,14 @@ Any association in these controls falsifies biology-only explanations.
 ```mermaid
 graph TD
     Frailty --> Vaccination
+    Frailty --> Death
     Age --> Vaccination
-    Sex --> Vaccination
     Age --> Death
+    Sex --> Vaccination
     Sex --> Death
     Vaccination --> Death
-    Frailty --> Death
+
 ```
-
-This illustrates the dominant **selection bias pathway**:  
-**Vaccination ← Frailty → Death**
-
----
-
 ## 7. Empirical Tests Implemented
 
 Three independent falsification tests exploit temporal directionality and negative controls to probe the biology-only null hypothesis.
@@ -173,7 +168,7 @@ This is precisely the kind of problem that C.S. Peirce warned about over a centu
 
 **We can claim:**
 
-- Biology-only models are incompatible with the data  
+- Biology-only models appear **highly inconsistent** with the observed data patterns  
 - Selection on latent health is **necessary**  
 - Selection alone is often **sufficient** to reproduce observed patterns  
 
@@ -186,11 +181,13 @@ This is precisely the kind of problem that C.S. Peirce warned about over a centu
 
 This is **partial identification**, ruling out a class of models rather than point-estimating parameters.
 
+The evidence from temporal falsification, negative controls, and placebo simulations is sufficiently strong and convergent that **maintaining a purely biological explanation as adequate would require substantially downplaying** the foundational role of temporal precedence and negative control principles in causal inference.
+
 ---
 
 ## 10. Summary
 
-Temporal falsification, negative controls, and placebo simulations demonstrate that observed mortality patterns **cannot** arise from biology alone.  
+Temporal falsification, negative controls, and placebo simulations demonstrate that observed mortality patterns are **extremely difficult to reconcile** with a purely biological mechanism.  
 
 This is **not a vaccine effectiveness study**.  
 It is a demonstration of **bias necessity** and **selection sufficiency**, grounded in structural logic, temporal constraints, and negative controls.
