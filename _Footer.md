@@ -6,6 +6,10 @@
 
 - Bias-Necessity RMST Audit: [Methodological Framework Bias Necessity via Biology only Falsification](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Methodological-Framework-Bias-Necessity-via-Biology-only-Falsification)
 
+- Quick Run Results : [Quick Run Results – Bias‐Necessity RMST Audit](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Quick-Run-Results-%E2%80%93-Bias%E2%80%90Necessity-RMST-Audit)
+
+<br>
+
 ---
 
 ## PART II: RMST Research & Methodological Comparisons
