@@ -1,4 +1,4 @@
-# Full Run Results: Bias-Necessity RMST Falsification Analysis (100% Czech Data)
+## Full Run Results: Bias-Necessity RMST Falsification Analysis (100% Czech Data)
 
 **Completed: January 2026**  
 This page presents the results from the **full-population run** (n ≈ 10.81 million subjects) of the **Bias-Necessity RMST Falsification Pipeline** using the complete Czech mortality-vaccination registry extract.
