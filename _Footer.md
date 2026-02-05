@@ -12,7 +12,7 @@
 
 ---
 
-- Descriptive Event-Time Hazard Study : [Run Results](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Full-Run-Results-%E2%80%93-Bias%E2%80%90Necessity-RMST-Audit)
+- Descriptive Event-Time Hazard Study : [Run Results - Mortality Timing Around Vaccination Eligibility in Czechia](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Full-Run-Results-%E2%80%93-Bias%E2%80%90Necessity-RMST-Audit)
 
 <br>
 
