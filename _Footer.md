@@ -12,6 +12,12 @@
 
 ---
 
+- Descriptive Event-Time Hazard Study : [Run Results](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/wiki/Full-Run-Results-%E2%80%93-Bias%E2%80%90Necessity-RMST-Audit)
+
+<br>
+
+---
+
 ## PART II: RMST Research & Methodological Comparisons
 
 ### Scientific RSTM Scripts
