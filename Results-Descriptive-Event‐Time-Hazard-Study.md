@@ -88,7 +88,7 @@ This page summarizes the descriptive analysis of all-cause mortality hazards in 
 - **Negative controls** (0–5, 5–12): Flat patterns reinforce bias story.
 
 ## Full Population Plot (0–112 Years)
-![Full Population (0–112)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/raw/main/Plot%20Results/TDR_DiT_COHORT/tdr_dit_event_study%20AG%200-112.svg)
+![Full Population (0–112)](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/TDR_DiT/tdr_dit_event_study.svg)
 
 ## Interactive Plots
 - Full population: [event_study.html](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Plot%20Results/TDR_DiT/event_study.html) (open in browser)
