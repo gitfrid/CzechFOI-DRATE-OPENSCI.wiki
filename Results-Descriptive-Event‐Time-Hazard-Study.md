@@ -1,4 +1,4 @@
-# Descriptive Event-Time Hazard Study: Mortality Timing Around COVID Vaccination Eligibility Dates in Czechia (2020–2023)
+## Descriptive Event-Time Hazard Study: Mortality Timing Around COVID Vaccination Eligibility Dates in Czechia (2020–2023)
 
 This page summarizes the descriptive analysis of all-cause mortality hazards in relative time around cohort-specific vaccination eligibility dates, using full population data from Czechia (~10.9M subjects aged 0–112).
 
