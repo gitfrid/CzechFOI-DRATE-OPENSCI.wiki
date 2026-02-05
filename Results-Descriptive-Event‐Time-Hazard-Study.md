@@ -95,8 +95,8 @@ This page summarizes the descriptive analysis of all-cause mortality hazards in 
 - Cohort-specific HTML files available in repo.
 
 ## Data & Code
-- Script: [tdr_dit_final.py](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Py%20Scripts/tdr_dit_final.py)
-- Results CSVs: per cohort (e.g., results_70-80.csv)
+- Script: [Temporal Dose Response Discontinuity in Time Event cohort plt.py](https://github.com/gitfrid/CzechFOI-DRATE-OPENSCI/blob/main/Py%20Scripts/Temporal%20Dose%20Response%20Discontinuity%20in%20Time%20Event%20cohort%20plt.py)
+- Results CSVs: per cohort 
 - Metadata: run_info_{cohort}.json
 
 ## Conclusion
